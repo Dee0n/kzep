@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "signatures": [
+    "MIIN...base64 CMS первого файла...",
+    "MIIN...base64 CMS второго файла..."
+  ],
+  "log": [
+    "kzep 1.0.0.0, окно подписи, файлов 2, движок KalkanCryptCOM",
+    "..."
+  ]
+}

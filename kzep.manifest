@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity type="win32" name="kzep" version="1.0.0.0" processorArchitecture="amd64"/>
+  <!-- KalkanCryptCOM без регистрации в реестре: dll рядом с exe -->
+  <file name="KalkanCryptCOM.dll">
+    <comClass clsid="{0F1065E7-5D87-4693-BE33-E42A299D685A}" threadingModel="Apartment" progid="KalkanCryptCOM.KalkanCryptCOM" description="KalkanCrypt COM Object"/>
+  </file>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
