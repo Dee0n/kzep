@@ -8,6 +8,8 @@ It was written for 1C:Document Management, where people work in the 1C thin clie
 
 ![Signing window](docs/sign-ui.png)
 
+kzep contains no cryptography of its own. Opening keys, signing and verifying are done by KalkanCrypt from the NCA RK SDK, which you obtain from NCA RK yourself. kzep shows the window, passes calls to the library and writes the result.
+
 ## How it differs from NCALayer
 
 NCALayer runs all the time and takes commands from web pages over WebSocket. kzep is started by the program that needs a signature, shows a key selection window and exits. Websites built for NCALayer will not work with kzep. It is meant for desktop and server software: 1C, scripts, your own applications.
